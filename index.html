@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon site personnel - Responsive</title>
+  <style>
+    /* Structure de base */
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Entête */
+    header {
+      flex: 0 0 25%;
+      height: 25vh;
+    }
+
+    header iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Contenu principal : menu + contenu */
+    main {
+      display: flex;
+      flex: 1;
+      height: 75vh;
+    }
+
+    main iframe {
+      border: none;
+      height: 100%;
+    }
+
+    .menu {
+      flex: 0 0 25%;
+      width: 25%;
+    }
+
+    .contenu {
+      flex: 1;
+      width: 75%;
+    }
+
+    /* Responsive pour écrans ≤ 768px */
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+      .menu {
+        flex: 0 0 auto;
+        height: 30vh;
+        width: 100%;
+      }
+      .contenu {
+        flex: 1;
+        width: 100%;
+      }
+      header {
+        height: auto;
+        flex: 0 0 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <iframe src="entete.html" name="entete" scrolling="no"></iframe>
+  </header>
+
+  <main>
+    <iframe src="menu.html" name="menu" class="menu"></iframe>
+    <iframe src="accueil.html" name="fenetreC" class="contenu"></iframe>
+  </main>
+</body>
+</html>

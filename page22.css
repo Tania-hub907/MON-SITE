@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #ffffff, #800020);
+    color: #1a1a1a;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-bottom: 3px solid #b30000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    color: #f5f5f5;
+}
+
+header div {
+    text-align: center;
+}
+
+header img {
+    max-height: 70px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.5);
+}
+
+header strong {
+    font-size: 1.6em;
+    color: #ff4d4d;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+header a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #ff4d4d;
+    text-decoration: underline;
+}
+
+section {
+    margin-top: 40px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #800020;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: left;
+    font-size: 1.6em;
+    border-left: 5px solid #800020;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    color: #800020;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #b30000;
+}
+
+a {
+    color: #b30000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #800020;
+}
+
+/* Media Queries pour rendre page22 responsive */
+@media screen and (max-width: 1024px) {
+    body {
+        padding: 30px 15px;
+    }
+    section {
+        padding: 20px;
+    }
+    header strong {
+        font-size: 1.4em;
+    }
+    header img {
+        max-height: 60px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        text-align: center;
+        padding: 15px;
+    }
+    header div {
+        margin: 5px 0;
+    }
+    header strong {
+        font-size: 1.3em;
+    }
+    header img {
+        max-height: 50px;
+    }
+    section {
+        padding: 15px;
+        margin-top: 20px;
+    }
+    h2 {
+        font-size: 1.4em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        padding: 15px 10px;
+    }
+    header strong {
+        font-size: 1.1em;
+    }
+    header img {
+        max-height: 40px;
+    }
+    section {
+        padding: 10px;
+        margin-top: 15px;
+    }
+    h2 {
+        font-size: 1.2em;
+    }
+    label {
+        font-size: 0.95em;
+    }
+}

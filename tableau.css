@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: linear-gradient(to right, white, red);
+  font-family: 'Raleway', sans-serif;
+  color: #1a1a1a;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto; /* permet le scroll horizontal sur petits écrans */
+}
+
+table {
+  width: 90%;
+  max-width: 100%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+  border: 2px solid #b30000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+caption {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: #b30000;
+  margin-bottom: 10px;
+}
+
+thead th {
+  background-color: #b30000;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+tbody td, tbody th {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+tfoot td {
+  padding: 12px;
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #b30000;
+  text-align: center;
+}
+
+.positive-rating {
+  background-color: #ffe6e6;
+  color: #b30000;
+  font-weight: bold;
+}
+
+.negative-rating {
+  background-color: #fdd;
+  color: #800000;
+  font-style: italic;
+}
+
+.all-ages {
+  background-color: #fff0f0;
+  color: #cc0000;
+  font-weight: bold;
+}
+
+.vertical-header {
+  background-color: #b30000;
+  color: white;
+  font-weight: bold;
+  text-align: left;
+}
+
+/* Media Queries pour rendre le tableau responsive */
+@media screen and (max-width: 1024px) {
+  table {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  table {
+    font-size: 0.95em;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  table {
+    font-size: 0.9em;
+  }
+}

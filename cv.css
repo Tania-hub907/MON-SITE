@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(135deg, white, #b30000);
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+  background-color: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 8px 20px rgba(179, 0, 0, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 12px 30px rgba(179, 0, 0, 0.4);
+}
+
+.left {
+  flex: 1;
+  padding: 30px;
+  background: linear-gradient(to bottom, #fff5f5, #ffe6e6);
+  border-right: 2px solid #b30000;
+}
+
+.right {
+  flex: 2;
+  padding: 30px;
+  background-color: #ffffff;
+}
+
+h1 {
+  font-size: 2.2em;
+  color: #b30000;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #b30000;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #b30000;
+  padding-bottom: 5px;
+}
+
+.section-title {
+  font-size: 1.8em;
+  color: #b30000;
+  margin-bottom: 20px;
+  border-left: 6px solid #b30000;
+  padding-left: 12px;
+}
+
+p {
+  margin: 10px 0;
+  font-size: 1em;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+li {
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 15px;
+}
+
+li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #b30000;
+  font-weight: bold;
+}
+
+a {
+  color: #b30000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #800000;
+}
+
+/* Dates alignées à droite */
+h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  color: #800000;
+  font-size: 1.2em;
+}
+
+h3 span {
+  font-size: 0.95em;
+  color: #333;
+  font-style: italic;
+}
+
+/* Media Queries pour tablette et mobile */
+@media screen and (max-width: 1024px) {
+  body {
+    padding: 30px 20px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.4em;
+  }
+
+  .section-title {
+    font-size: 1.6em;
+    padding-left: 10px;
+  }
+
+  h3 {
+    font-size: 1.1em;
+  }
+
+  h3 span {
+    font-size: 0.9em;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    border: none;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  .section-title {
+    font-size: 1.4em;
+    padding-left: 8px;
+  }
+
+  p {
+    font-size: 0.95em;
+  }
+
+  ul {
+    padding-left: 15px;
+  }
+
+  li::before {
+    left: -2px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+    line-height: 1.4;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  .section-title {
+    font-size: 1.2em;
+    padding-left: 6px;
+  }
+
+  h3 {
+    font-size: 1em;
+  }
+
+  h3 span {
+    font-size: 0.85em;
+  }
+
+  p {
+    font-size: 0.9em;
+  }
+
+  ul {
+    padding-left: 10px;
+  }
+}

@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+    background: linear-gradient(to right, #1a1a1a, #800020);
+    color: #f5f5f5;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(to right, #1a1a1a, #800020);
+    border-bottom: 3px solid #b30000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    color: #f5f5f5;
+}
+
+header div {
+    text-align: center;
+}
+
+header img {
+    max-height: 70px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.5);
+}
+
+header strong {
+    font-size: 1.6em;
+    color: #ff4d4d;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+header a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #ff4d4d;
+    text-decoration: underline;
+}
+
+/* Media Queries pour rendre le header responsive */
+@media screen and (max-width: 1024px) {
+    header {
+        grid-template-columns: 1fr 2fr 1fr;
+        padding: 15px;
+    }
+
+    header strong {
+        font-size: 1.4em;
+    }
+
+    header img {
+        max-height: 60px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        padding: 10px;
+        text-align: center;
+    }
+
+    header div {
+        margin: 5px 0;
+    }
+
+    header strong {
+        font-size: 1.3em;
+    }
+
+    header img {
+        max-height: 50px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header {
+        padding: 8px;
+    }
+
+    header strong {
+        font-size: 1.1em;
+    }
+
+    header img {
+        max-height: 40px;
+    }
+}

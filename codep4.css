@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(to right, white, red);
+  color: #1a1a1a;
+  padding: 40px;
+  line-height: 1.6;
+}
+
+h2 {
+  color: #b30000;
+  border-left: 5px solid red;
+  padding-left: 10px;
+  margin-top: 40px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ul {
+  margin-bottom: 20px;
+  padding-left: 40px;
+}
+
+ol {
+  margin-bottom: 20px;
+  padding-left: 40px;
+}
+
+dl {
+  background-color: #fff5f5;
+  border-left: 4px solid red;
+  padding: 15px;
+  margin-bottom: 30px;
+}
+
+dt {
+  font-weight: bold;
+  color: #b30000;
+  margin-top: 10px;
+}
+
+dd {
+  margin-left: 20px;
+  font-style: italic;
+}
+
+/* Classes de listes */
+.retrait {
+  padding-left: 40px;
+}
+
+.pas_de_retrait {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.cercle {
+  list-style-type: circle;
+}
+
+.carre {
+  list-style-type: square;
+}
+
+.rien {
+  list-style-type: none;
+}
+
+.commence_a_zero {
+  list-style-type: decimal-leading-zero;
+}
+
+.lettres_minuscules {
+  list-style-type: lower-alpha;
+}
+
+.chiffres_romains {
+  list-style-type: upper-roman;
+}
+
+.lettres_grecques {
+  list-style-type: lower-greek;
+}
+
+/* Media queries pour rendre la page responsive */
+@media (max-width: 1024px) {
+  body {
+    padding: 30px 20px;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    padding-left: 8px;
+  }
+
+  ul, ol {
+    padding-left: 30px;
+  }
+
+  dl {
+    padding: 12px;
+  }
+
+  dd {
+    margin-left: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 15px;
+  }
+
+  h2 {
+    font-size: 1.3em;
+    padding-left: 6px;
+    margin-top: 30px;
+  }
+
+  ul, ol {
+    padding-left: 20px;
+  }
+
+  dl {
+    padding: 10px;
+  }
+
+  dd {
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+    line-height: 1.4;
+  }
+
+  h2 {
+    font-size: 1.1em;
+    padding-left: 4px;
+    margin-top: 20px;
+  }
+
+  ul, ol {
+    padding-left: 15px;
+  }
+
+  dl {
+    padding: 8px;
+  }
+
+  dd {
+    margin-left: 5px;
+  }
+}

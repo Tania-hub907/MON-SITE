@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: linear-gradient(to right, white, red);
+  font-family: 'Raleway', sans-serif;
+  color: #1a1a1a;
+}
+
+form {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 1em;
+  background-color: #fffafa;
+  color: #333;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #b30000;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 10px 20px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-right: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #b30000;
+}
+
+input[type="radio"] {
+  margin-right: 8px;
+}
+
+textarea {
+  resize: vertical;
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+
+legend {
+  font-weight: 600;
+  color: red;
+  margin-bottom: 10px;
+}
+
+fieldset {
+  border: none;
+  margin-bottom: 20px;
+}
+
+/* Media queries pour rendre le formulaire responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 15px;
+  }
+
+  form {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  input[type="submit"],
+  input[type="reset"] {
+    width: 48%;
+    padding: 10px 0;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  form {
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  input[type="submit"],
+  input[type="reset"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  label, legend {
+    font-size: 0.95em;
+  }
+
+  input[type="text"],
+  textarea {
+    font-size: 0.95em;
+    padding: 8px;
+  }
+}

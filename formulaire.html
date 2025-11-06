@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulaire de souhait</title>
+  <link rel="stylesheet" href="formulaire.css">
+</head>
+
+<body>
+  <form method="post" action="cible_formulaire.php"> 
+    <fieldset> 
+      <legend>Vos coordonnées</legend> 
+
+      <label for="nom">Quel est votre nom ?</label><br> 
+      <input type="text" name="nom" id="nom" tabindex="10"><br> 
+
+      <label for="prenom">Quel est votre prénom ?</label><br> 
+      <input type="text" name="prenom" id="prenom" tabindex="20"><br> 
+
+      <label for="email">Quel est votre e-mail ?</label><br> 
+      <input type="email" name="email" id="email" tabindex="30"><br> 
+    </fieldset> 
+
+    <fieldset> 
+      <legend>Votre souhait</legend> 
+
+      <p>
+        Faites un souhait que vous voudriez voir exaucé :<br> 
+        <input type="radio" name="souhait" value="riche" id="riche" tabindex="40">
+        <label for="riche">Être riche</label><br> 
+
+        <input type="radio" name="souhait" value="celebre" id="celebre" tabindex="50">
+        <label for="celebre">Être célèbre</label><br> 
+
+        <input type="radio" name="souhait" value="intelligent" id="intelligent" tabindex="60">
+        <label for="intelligent">Être <strong>encore</strong> plus intelligent</label><br> 
+
+        <input type="radio" name="souhait" value="autre" id="autre" tabindex="70">
+        <label for="autre">Autre...</label><br> 
+      </p>
+
+      <textarea name="precisions" id="precisions" cols="40" rows="4" tabindex="80"></textarea>
+    </fieldset>
+
+    <p>
+      <input type="submit" value="Envoyer"> 
+      <input type="reset" value="Réinitialiser">
+    </p>
+  </form>
+</body>
+</html>

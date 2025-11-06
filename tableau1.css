@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(to right, white, red);
+  padding: 40px 20px;
+  color: #1a1a1a;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto; /* permet le scroll horizontal sur petits écrans */
+}
+
+table {
+  border-collapse: collapse;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 100%;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+  border: 2px solid #b30000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th, table td {
+  border: 1px solid #333;
+  padding: 12px;
+  text-align: center;
+}
+
+caption {
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 1.4em;
+  color: #b30000;
+  margin-bottom: 10px;
+}
+
+.rouge {
+  color: red;
+  font-weight: bold;
+} 
+
+.positionRGL3 {
+  writing-mode: sideways-lr;
+  transform: rotate(180deg);
+  font-weight: bold;
+  color: #b30000;
+}
+
+.rotate {
+  color: green;
+  transform: rotate(-45deg);
+  display: inline-block;
+  font-weight: bold;
+}
+
+.rotate2 {
+  color: green;
+  transform: rotate(45deg);
+  display: inline-block;
+  font-weight: bold;
+}
+
+tbody tr:hover {
+  background-color: #ffe6e6;
+  transition: background-color 0.3s ease;
+}
+
+/* Media Queries pour rendre le tableau responsive */
+@media screen and (max-width: 1024px) {
+  table {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  table th, table td {
+    padding: 8px;
+    font-size: 0.9em;
+  }
+  .positionRGL3, .rotate, .rotate2 {
+    transform: none; /* supprime les rotations sur petit écran pour lisibilité */
+    writing-mode: horizontal-tb;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  table th, table td {
+    padding: 6px;
+    font-size: 0.8em;
+  }
+}
